@@ -1,0 +1,6 @@
+EXETYPE WINDOWS
+
+EXPORTS
+	get_tool_info_w
+
+	empty_remover
